@@ -1,0 +1,9 @@
+{
+  "name": "neowise-candidate-triage-starter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env server.mjs",
+    "test": "node --test"
+  }
+}
